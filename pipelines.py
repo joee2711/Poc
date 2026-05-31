@@ -1,6 +1,6 @@
 import requests
-from poc.config import HF_TOKEN, LLM_URL, LLM_MODEL
-from poc.vector_store import InMemoryVectorStore
+from config import HF_TOKEN, LLM_URL, LLM_MODEL
+from vector_store import InMemoryVectorStore
 
 class RAGPipelineBase:
     def __init__(self, vector_store: InMemoryVectorStore, token=HF_TOKEN, endpoint=LLM_URL, model=LLM_MODEL):

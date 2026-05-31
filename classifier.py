@@ -1,7 +1,7 @@
 import json
 import re
 import requests
-from poc.config import HF_TOKEN, LLM_URL, LLM_MODEL
+from config import HF_TOKEN, LLM_URL, LLM_MODEL
 
 class QueryClassifier:
     def __init__(self, token=HF_TOKEN, endpoint=LLM_URL, model=LLM_MODEL):
